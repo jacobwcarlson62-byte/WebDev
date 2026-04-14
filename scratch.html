@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jake Carlson</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="navbar">
+  <a href="index.html">Home</a>
+  <a href="resume.html">Resume</a>
+  <a href="app.html">Web App</a>
+</div>
+  <div class="header">
+    <h1>My Hobby: Basketball</h1>
+  </div>
+
+  <div class="main">
+    <p>
+      My name is Jake Carlson, and I love playing basketball and improving my skills.
+      I also have a passion for watching LeBron James play basketball, and I hope he
+      can get one more national championship before he retires.
+    </p>
+
+    <p><a href="#video">Jump to Basketball Video</a></p>
+
+    <h2>My Interests</h2>
+    <ol>
+      <li>Sports
+        <ul>
+          <li>Basketball</li>
+          <li>Football</li>
+          <li>Tennis</li>
+        </ul>
+      </li>
+      <li>Other Hobbies
+        <ul>
+          <li>Cars</li>
+          <li>LeBron James</li>
+        </ul>
+      </li>
+    </ol>
+
+    <h2>My Favorite Sport</h2>
+    <img src="lebron.jpg" alt="LeBron James" width="400">
+
+    <h2 id="video">Basketball Highlights</h2>
+    <iframe width="560" height="315"
+      src="https://www.youtube.com/embed/uuSj5EW6ELA"
+      title="YouTube video player"
+      frameborder="0"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      allowfullscreen>
+    </iframe>
+
+    <h2 id="tableau">Basketball Data Visualization</h2>
+    <p>Here is a live visual ranking NBA players based on clutchness.</p>
+
+    <div class='tableauPlaceholder' id='viz1776133870846' style='position: relative'>
+      <noscript>
+        <a href='#'>
+          <img alt='Dashboard 1'
+            src='https://public.tableau.com/static/images/NB/NBAClutch/Dashboard1/1_rss.png'
+            style='border: none' />
+        </a>
+      </noscript>
+      <object class='tableauViz' style='display:none;'>
+        <param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' />
+        <param name='embed_code_version' value='3' />
+        <param name='site_root' value='' />
+        <param name='name' value='NBAClutch/Dashboard1' />
+        <param name='tabs' value='no' />
+        <param name='toolbar' value='yes' />
+        <param name='static_image' value='https://public.tableau.com/static/images/NB/NBAClutch/Dashboard1/1.png' />
+        <param name='animate_transition' value='yes' />
+        <param name='display_static_image' value='yes' />
+        <param name='display_spinner' value='yes' />
+        <param name='display_overlay' value='yes' />
+        <param name='display_count' value='yes' />
+        <param name='language' value='en-US' />
+      </object>
+    </div>
+
+    <script type='text/javascript'>
+      var divElement = document.getElementById('viz1776133870846');
+      var vizElement = divElement.getElementsByTagName('object')[0];
+      vizElement.style.minWidth = '420px';
+      vizElement.style.maxWidth = '650px';
+      vizElement.style.width = '100%';
+      vizElement.style.minHeight = '587px';
+      vizElement.style.maxHeight = '887px';
+      vizElement.style.height = (divElement.offsetWidth * 0.75) + 'px';
+      var scriptElement = document.createElement('script');
+      scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';
+      vizElement.parentNode.insertBefore(scriptElement, vizElement);
+    </script>
+
+    <h2>Click Here for a Surprise</h2>
+    <p><a href="app.html">Open My Basketball Guessing Game</a></p>
+
+    <h2>Navigation</h2>
+    <ul>
+      <li><a href="index.html">Back to Professional Homepage</a></li>
+    </ul>
+  </div>
+
+  <div class="footer">
+    <p>© 2026 Jake Carlson</p>
+  </div>
+</body>
+</html>
